@@ -1,0 +1,12 @@
+CCNA_Commands.zip
+*.bak
+*.backup
+*.backup-*
+*.tmp
+*.temp
+*.pkt~
+*.pkt.bak
+*.pkt.tmp
+*~
+.DS_Store
+Thumbs.db
